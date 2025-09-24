@@ -1,0 +1,262 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100..900&display=swap");
+
+/* 🔸 Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif !important;
+}
+
+/* 🔸 Body and Background */
+body {
+  background-color: #1f2937;
+  color: #f9fafb;
+  background-image: url('./assets/office.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+  position: relative;
+  z-index: 0;
+}
+
+/* 🔸 Dark Overlay */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.832);
+  z-index: -1;
+}
+
+/* 🔸 Typography */
+h4 {
+  margin-bottom: 14px;
+}
+li {
+  list-style: none;
+}
+a {
+  color: #f97316;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+a:hover {
+  color: #facc15;
+}
+
+/* 🔸 Navbar Styling */
+.main-nav {
+  padding: 30px 60px 0px 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+}
+
+.logo {
+  color: white;
+  font-weight: 200;
+  font-size: 2rem;
+}
+
+/* 🔸 Nav Links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.nav-links a {
+  color: white;
+  font-size: 1rem;
+  padding: 6px 10px;
+}
+
+.nav-links a:hover {
+  color: #00bcd4;
+}
+
+/* 🔸 Dropdown */
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+li {
+  position: relative;
+}
+
+.dropdown::after {
+  content: " ▼";
+  font-size: 0.8rem;
+  margin-left: 4px;
+}
+
+li ul {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  opacity: 0;
+  visibility: hidden;
+  background-color: #1f2937;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  transition: all 0.3s ease;
+  min-width: 200px;
+  z-index: 10;
+}
+
+li:hover ul {
+  opacity: 1;
+  visibility: visible;
+}
+
+li ul li a {
+  display: block;
+  padding: 10px;
+  color: #f9fafb;
+  font-size: 0.95rem;
+  text-align: left;
+  border-radius: 5px;
+}
+li ul li a:hover {
+  background-color: #374151;
+  color: #f97316;
+}
+
+/* 🔸 Auth Buttons */
+
+.auth-buttons .btn {
+  background-color: #00bcd4;
+  color: white;
+  border: none;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: 500;
+  transition: background 0.3s;
+  margin-left: 14px;
+}
+.auth-buttons .btn:hover {
+  background-color: #0097a7;
+}
+
+/* 🔸 Form Container */
+.container {
+  max-width: 400px;
+  margin: auto;
+  padding: 40px 30px;
+  border-radius: 15px;
+  background: #1f2937;
+  border: 1px solid rgb(66, 66, 66);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* 🔸 Inputs */
+input {
+  background-color: #1f2937;
+  color: #f9fafb;
+  border: 1px solid #4b5563;
+  border-radius: 5px;
+  padding: 10px;
+  width: 100%;
+  margin-top: 1.5rem;
+}
+
+/* 🔸 Buttons */
+button,
+.btn {
+  background-color: #9c44ef;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 1.5rem;
+  font-size: 14px;
+}
+
+button:hover,
+.btn:hover {
+  background-color: #dc2626;
+}
+
+/* 🔸 Forget Password */
+.forget-pass {
+  font-size: 12px;
+  text-align: right;
+  margin-top: 6px;
+}
+
+/* 🔸 Pages */
+.content {
+  max-width: 700px;
+  margin: 7rem auto 0 auto;
+}
+
+.about-container {
+  max-width: 600px;
+  margin: 5rem auto;
+  padding: 2rem;
+  color: #f9fafb;
+  border-radius: 10px;
+}
+
+.about-title {
+  margin-bottom: 1rem;
+  color: #f97316;
+}
+
+.about-text {
+  line-height: 1.8rem;
+}
+
+.about-text-margin {
+  margin-top: 1rem;
+}
+
+.service-section {
+  padding: 4rem 2rem;
+  text-align: center;
+  color: #f9fafb;
+}
+
+.service-title {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.service-description {
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.service-cards {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 3rem;
+  flex-wrap: wrap;
+}
+
+.service-card {
+  background-color: #111827;
+  padding: 20px;
+  border-radius: 8px;
+  width: 250px;
+}
+
+form p {
+  margin-top: 12px;
+}
